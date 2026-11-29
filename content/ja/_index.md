@@ -71,7 +71,7 @@ sections:
         共同研究、試料提供、測定のご相談を歓迎します。
         学生の見学・配属に関するお問い合わせもお気軽にどうぞ。
 
-        yoshida.shoji.gu [at] u.tsukuba.ac.jp
+        [yoshida.shoji.gu@u.tsukuba.ac.jp](mailto:yoshida.shoji.gu@u.tsukuba.ac.jp)
     design:
       columns: '1'
 ---

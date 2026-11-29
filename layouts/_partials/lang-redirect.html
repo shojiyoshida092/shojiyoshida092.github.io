@@ -1,0 +1,31 @@
+{{- /* First-visit language routing: send Japanese-locale browsers to /ja/.
+       Only on the English home page, and never when the visitor just came
+       from the Japanese side via the language switcher. */ -}}
+{{ if and (eq site.Language.Lang "en") .IsHome }}
+<script>
+(function () {
+  try {
+    var path = window.location.pathname;
+    if (path !== '/' && path !== '/index.html') return;
+
+    // Respect an explicit switch away from Japanese earlier in this session.
+    var store = null;
+    try { store = window.sessionStorage; } catch (e) {}
+    if (store && store.getItem('langRouted')) return;
+
+    // Arrived here from the Japanese pages: the visitor chose English.
+    var ref = document.referrer || '';
+    if (ref.indexOf(window.location.origin) === 0 && ref.indexOf('/ja/') !== -1) {
+      if (store) store.setItem('langRouted', '1');
+      return;
+    }
+
+    var lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+    if (lang.slice(0, 2) !== 'ja') return;
+
+    if (store) store.setItem('langRouted', '1');
+    window.location.replace('/ja/');
+  } catch (e) {}
+})();
+</script>
+{{ end }}

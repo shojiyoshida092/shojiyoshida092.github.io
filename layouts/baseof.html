@@ -7,6 +7,7 @@
       data-hbb-relurl="{{ "" | relURL }}">
   {{ partial "site_head" . }}
   <body class="bg-[var(--hb-color-background)] text-[var(--hb-color-foreground)] page-wrapper" id="top">
+    {{ partial "lang-redirect.html" . }}
     <div id="page-bg"></div>
     <div class="page-header {{ if site.Params.hugoblox.header.sticky }}sticky top-0 z-30{{ end }}">
       {{/* Load header block */}}
