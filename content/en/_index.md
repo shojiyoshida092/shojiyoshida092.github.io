@@ -26,6 +26,13 @@ sections:
         size: medium
         shape: circle
 
+  - block: news
+    content:
+      title: 'News'
+      count: 5
+    design:
+      columns: '1'
+
   - block: markdown
     content:
       title: 'Research'

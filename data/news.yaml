@@ -1,0 +1,20 @@
+# お知らせ（News）
+#
+# 新しい項目を一番上に追加してください。表示は date の新しい順に自動で並びます。
+#   date : YYYY-MM-DD
+#   en   : 英語ページに表示する文章
+#   ja   : 日本語ページに表示する文章（省略すると en が使われます）
+# 文章中では Markdown が使えます（*斜体*、**太字**、[リンク](URL)）。
+# トップページに表示する件数は content/en/_index.md と content/ja/_index.md の
+# news ブロックの `count` で変更できます。
+
+- date: "2026-11-19"
+  en: >-
+    Gave a tutorial talk, *Time-resolved STM: what we can see now and what to
+    look at next*, at the 2nd meeting on Surface Photonic Processes and Advanced
+    Research Convergence (SPARC), "Creation of structured electromagnetic fields
+    and nanoscale measurement", jointly hosted by WPI-SKCM² and HiSOR.
+  ja: >-
+    WPI-SKCM² ・ HiSOR 共催「第2回 表面・光融合先端計測研究会（SPARC）—
+    構造化電磁場の創成とナノ計測」にて、チュートリアル講演
+    「時間分解STM ― いま何が見えるか，次に何を見るか」を行いました。

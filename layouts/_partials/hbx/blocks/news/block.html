@@ -1,0 +1,45 @@
+{{/* Hugo Blox: News — data/news.yaml の項目を新しい順に表示する */}}
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $content := $block.content }}
+{{ if not (reflect.IsMap $content) }}{{ $content = dict }}{{ end }}
+
+{{ $title := "" }}
+{{ with index $content "title" }}{{ $title = printf "%v" . | emojify | $page.RenderString }}{{ end }}
+{{ $count := 5 }}
+{{ with index $content "count" }}{{ $count = int . }}{{ end }}
+
+{{ $lang := site.Language.Lang }}
+{{ $items := slice }}
+{{ range hugo.Data.news }}
+  {{ $text := index . $lang }}
+  {{ if not $text }}{{ $text = index . "en" }}{{ end }}
+  {{ if and $text .date }}
+    {{ $items = $items | append (dict "date" (printf "%v" .date) "text" (printf "%v" $text)) }}
+  {{ end }}
+{{ end }}
+{{ $items = sort $items "date" "desc" }}
+{{ if gt $count 0 }}{{ $items = first $count $items }}{{ end }}
+
+{{ if $items }}
+<div class="flex flex-col max-w-prose mx-auto gap-3 px-6">
+  {{ with $title }}
+  <div class="mb-6 text-3xl font-bold text-gray-900 dark:text-white text-center">{{ . }}</div>
+  {{ end }}
+
+  <ul class="w-full space-y-5 list-none pl-0">
+    {{ range $items }}
+    {{ $t := time.AsTime .date }}
+    <li class="flex flex-col sm:flex-row sm:gap-6 border-b border-gray-200/40 dark:border-gray-700/40 pb-5 last:border-0">
+      <time datetime="{{ .date }}"
+            class="shrink-0 sm:w-32 mb-1 sm:mb-0 text-sm font-medium tabular-nums text-primary-700 dark:text-primary-400">
+        {{ if eq $lang "ja" }}{{ $t.Format "2006年1月2日" }}{{ else }}{{ $t.Format "2 Jan 2006" }}{{ end }}
+      </time>
+      <div class="prose prose-slate dark:prose-invert max-w-none prose-p:my-0">
+        {{ .text | emojify | $page.RenderString }}
+      </div>
+    </li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}
