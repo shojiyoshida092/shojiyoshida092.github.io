@@ -1,0 +1,24 @@
+# Languages
+#   English is the default language; Japanese is served under /ja/.
+
+en:
+  label: English
+  locale: en-us
+  contentDir: content/en
+  weight: 1
+  title: Shoji Yoshida
+  params:
+    description: "Ultrafast scanning probe microscopy — terahertz STM and the electronic structure of two-dimensional materials. University of Tsukuba."
+
+ja:
+  label: 日本語
+  locale: ja-jp
+  contentDir: content/ja
+  weight: 2
+  title: 吉田 昭二
+  params:
+    description: "超高速走査プローブ顕微鏡 — テラヘルツSTMと二次元物質の電子状態。筑波大学。"
+    hugoblox:
+      identity:
+        name: "吉田 昭二"
+        tagline: "超高速走査プローブ顕微鏡"

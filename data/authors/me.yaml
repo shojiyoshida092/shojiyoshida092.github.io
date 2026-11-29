@@ -1,0 +1,52 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Shoji Yoshida
+  given: Shoji
+  family: Yoshida
+  alternate: 吉田 昭二
+  pronunciation: ''
+postnominals:
+  - PhD
+role: Associate Professor
+bio: |
+  Shoji Yoshida develops ultrafast scanning probe microscopy at the University
+  of Tsukuba. His group combines the atomic spatial resolution of scanning
+  tunneling microscopy with sub-picosecond temporal resolution by using
+  single-cycle terahertz pulses as an ultrafast bias transient across the
+  tunnel junction, and applies low-temperature STM/STS to the local electronic
+  structure of two-dimensional materials.
+
+affiliations:
+  - name: Institute of Pure and Applied Sciences, University of Tsukuba
+    url: https://www.tsukuba.ac.jp/en/
+
+links:
+  - icon: at-symbol
+    url: "mailto:yoshida.shoji.gu@u.tsukuba.ac.jp"
+    label: E-mail
+  - icon: hero/academic-cap
+    url: "https://trios.tsukuba.ac.jp/en/researcher/0000000673"
+    label: University profile (TRIOS)
+
+interests:
+  - Terahertz scanning tunneling microscopy
+  - Ultrafast carrier and quasiparticle dynamics
+  - Two-dimensional materials and moiré superlattices
+  - Scanning tunneling spectroscopy
+
+education:
+  - degree: Doctor of Engineering
+    year: "2001 – 2006"
+    institution: University of Tsukuba
+    summary: |
+      Graduate School of Pure and Applied Sciences, Institute of Applied
+      Physics (Electronic and Physical Engineering).
+
+experience:
+  - role: Associate Professor
+    org: Institute of Pure and Applied Sciences, University of Tsukuba
+    summary: |
+      Developing terahertz scanning tunneling microscopy and applying it to
+      two-dimensional materials.

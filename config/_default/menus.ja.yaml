@@ -1,0 +1,17 @@
+# 日本語版のナビゲーション
+main:
+  - name: ホーム
+    url: /ja/
+    weight: 10
+  - name: 研究内容
+    url: /ja/research/
+    weight: 20
+  - name: 研究費
+    url: /ja/funding/
+    weight: 30
+  - name: 装置（英語）
+    url: /instrumentation/
+    weight: 40
+  - name: 論文（英語）
+    url: /publications/
+    weight: 50

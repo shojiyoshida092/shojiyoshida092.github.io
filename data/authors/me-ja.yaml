@@ -1,0 +1,42 @@
+schema: hugoblox/author/v1
+slug: me-ja
+is_owner: false
+name:
+  display: 吉田 昭二
+  given: 昭二
+  family: 吉田
+  alternate: Shoji Yoshida
+role: 准教授
+bio: |
+  単一サイクルテラヘルツパルスを用いた超高速走査プローブ顕微鏡の開発と、
+  二次元物質の局所電子状態の研究を行っています。走査トンネル顕微鏡の原子分解能と
+  サブピコ秒の時間分解能を同一の測定で両立させることを目指しています。
+
+affiliations:
+  - name: 筑波大学 数理物質系
+    url: https://www.tsukuba.ac.jp/
+
+links:
+  - icon: at-symbol
+    url: "mailto:yoshida.shoji.gu@u.tsukuba.ac.jp"
+    label: メール
+  - icon: hero/academic-cap
+    url: "https://trios.tsukuba.ac.jp/researcher/0000000673"
+    label: 研究者総覧（TRIOS）
+
+interests:
+  - テラヘルツ走査トンネル顕微鏡
+  - 超高速キャリア・準粒子ダイナミクス
+  - 二次元物質とモアレ超格子
+  - 走査トンネル分光
+
+education:
+  - degree: 博士（工学）
+    year: "2001年 – 2006年"
+    institution: 筑波大学 大学院数理物質科学研究科 電子・物理工学専攻
+
+experience:
+  - role: 准教授
+    org: 筑波大学 数理物質系
+    summary: |
+      テラヘルツ走査トンネル顕微鏡の開発と、二次元物質への応用。
