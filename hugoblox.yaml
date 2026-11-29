@@ -2,7 +2,7 @@ build:
   hugo_version: '0.170.1'
 deploy:
   # Deployment target: github-pages, netlify, vercel, cloudflare, or none
-  host: 'github-pages'
+  host: 'none'
 template:
   id: "academic-cv"
   name: "Academic CV"
