@@ -10,8 +10,8 @@ main:
     url: /ja/funding/
     weight: 30
   - name: 装置（英語）
-    url: /instrumentation/
+    url: ../instrumentation/
     weight: 40
   - name: 論文（英語）
-    url: /publications/
+    url: ../publications/
     weight: 50
