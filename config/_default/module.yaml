@@ -5,11 +5,6 @@
 ############################
 
 
-replacements:
-  - 'github.com/HugoBlox/kit/modules/blox -> /home/claude/vendor/hugoblox-kit/modules/blox'
-  - 'github.com/HugoBlox/kit/modules/slides -> /home/claude/vendor/hugoblox-kit/modules/slides'
-  - 'github.com/HugoBlox/kit/modules/analytics -> /home/claude/vendor/hugoblox-kit/modules/analytics'
-
 imports:
   - path: github.com/HugoBlox/kit/modules/blox
   - path: github.com/HugoBlox/kit/modules/slides
