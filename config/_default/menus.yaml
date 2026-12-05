@@ -12,6 +12,9 @@ main:
   - name: Publications
     url: /publications/
     weight: 40
+  - name: Talks
+    url: /presentations/
+    weight: 45
   - name: Funding
     url: /funding/
     weight: 50

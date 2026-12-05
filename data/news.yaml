@@ -8,6 +8,18 @@
 # トップページに表示する件数は content/en/_index.md と content/ja/_index.md の
 # news ブロックの `count` で変更できます。
 
+- date: "2026-11-30"
+  en: >-
+    Presented a poster, *Instrumentation and Application of THz-STM for
+    Ultrafast Dynamics in 2D Materials*, at the International School and
+    Symposium on Nanodevices and quanTum Technologies (ISNTT2026) at the NTT
+    Atsugi R&D Center.
+  ja: >-
+    国際会議 ISNTT2026（International School and Symposium on Nanodevices and
+    quanTum Technologies、NTT厚木研究開発センタ）にて、ポスター発表
+    「Instrumentation and Application of THz-STM for Ultrafast Dynamics in
+    2D Materials」を行いました。
+
 - date: "2026-11-19"
   en: >-
     Gave a tutorial talk, *Time-resolved STM: what we can see now and what to

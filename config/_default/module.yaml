@@ -5,6 +5,11 @@
 ############################
 
 
+replacements:
+  - 'github.com/HugoBlox/kit/modules/blox -> /home/claude/vendor/hugoblox-kit/modules/blox'
+  - 'github.com/HugoBlox/kit/modules/slides -> /home/claude/vendor/hugoblox-kit/modules/slides'
+  - 'github.com/HugoBlox/kit/modules/analytics -> /home/claude/vendor/hugoblox-kit/modules/analytics'
+
 imports:
   - path: github.com/HugoBlox/kit/modules/blox
   - path: github.com/HugoBlox/kit/modules/slides
@@ -27,3 +32,26 @@ mounts:
     target: layouts
   - source: assets
     target: assets
+  # Content: one directory per language (declared explicitly, because defining
+  # any mount here replaces Hugo's default content mounts)
+  - source: content/en
+    target: content
+    sites:
+      matrix:
+        languages:
+          - en
+  - source: content/ja
+    target: content
+    sites:
+      matrix:
+        languages:
+          - ja
+  # Share the (language-neutral) publication entries with the Japanese site
+  - source: content/en/publications
+    target: content/publications
+    sites:
+      matrix:
+        languages:
+          - ja
+    files:
+      - '! _index.md'

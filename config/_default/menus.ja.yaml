@@ -9,9 +9,12 @@ main:
   - name: 研究費
     url: /ja/funding/
     weight: 30
-  - name: 装置（英語）
-    url: ../instrumentation/
+  - name: 装置・手法
+    url: /ja/instrumentation/
     weight: 40
-  - name: 論文（英語）
-    url: ../publications/
+  - name: 論文
+    url: /ja/publications/
     weight: 50
+  - name: 学会発表
+    url: /ja/presentations/
+    weight: 60

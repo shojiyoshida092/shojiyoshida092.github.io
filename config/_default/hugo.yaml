@@ -70,3 +70,10 @@ security:
       - '^node$'
 sitemap:
   _merge: deep
+
+# Hide the "N min read" estimate on every page (the theme reads this per page)
+cascade:
+  - target:
+      path: '/**'
+    reading_time: false
+    show_read_time: false

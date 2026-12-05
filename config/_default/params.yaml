@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: "Ultrafast scanning probe microscopy"
     # Site meta description for search engines and social sharing
-    description: "Terahertz scanning tunneling microscopy and the electronic structure of two-dimensional materials. University of Tsukuba."
+    description: "Lightwave-driven scanning tunneling microscopy and the electronic structure of two-dimensional materials. University of Tsukuba."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "" # Twitter/X handle for Twitter Cards (without @)
@@ -161,7 +161,7 @@ hugoblox:
       enable: true
     # Reading time estimates
     reading_time:
-      enable: true
+      enable: false
     # Academic citations
     citations:
       style: apa # apa | mla | chicago | ieee

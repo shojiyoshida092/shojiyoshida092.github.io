@@ -38,13 +38,13 @@ sections:
       title: 'Research'
       subtitle: ''
       text: |-
-        A scanning tunneling microscope resolves single atoms, but the bandwidth of
-        its tunnel junction and wiring limits its time resolution to the microsecond
-        range. We remove that limit by driving the junction with **single-cycle
-        terahertz pulses**: focused onto the tip, the THz near field acts as an
-        ultrafast bias transient that gates the tunnel current within a
-        sub-picosecond window. Atomic resolution and ultrafast time resolution
-        become available in the same measurement.
+        A scanning tunneling microscope resolves single atoms, but the preamplifier
+        that reads its tunnel current has a bandwidth of only a few kilohertz, so
+        anything faster is averaged away. **Lightwave-driven STM** removes that
+        limit: a sub-cycle terahertz pulse focused onto the tip drives the tunnel
+        current directly with its own field, within a window the waveform sets
+        rather than the circuit. Atomic resolution and sub-picosecond time
+        resolution become available in the same measurement.
 
         We apply this, together with conventional low-temperature STM and
         tunneling spectroscopy, to **two-dimensional materials** — transition metal
@@ -69,6 +69,7 @@ sections:
     design:
       view: article-grid
       columns: 2
+      show_read_time: false
 
   - block: collection
     content:

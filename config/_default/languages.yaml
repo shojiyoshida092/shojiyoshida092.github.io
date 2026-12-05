@@ -8,7 +8,7 @@ en:
   weight: 1
   title: Shoji Yoshida
   params:
-    description: "Ultrafast scanning probe microscopy — terahertz STM and the electronic structure of two-dimensional materials. University of Tsukuba."
+    description: "Ultrafast scanning probe microscopy — lightwave-driven STM and the electronic structure of two-dimensional materials. University of Tsukuba."
 
 ja:
   label: 日本語
@@ -17,7 +17,7 @@ ja:
   weight: 2
   title: 吉田 昭二
   params:
-    description: "超高速走査プローブ顕微鏡 — テラヘルツSTMと二次元物質の電子状態。筑波大学。"
+    description: "超高速走査プローブ顕微鏡 — 光波駆動STMと二次元物質の電子状態。筑波大学。"
     hugoblox:
       identity:
         name: "吉田 昭二"
