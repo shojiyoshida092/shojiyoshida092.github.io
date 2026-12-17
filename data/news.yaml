@@ -8,6 +8,25 @@
 # トップページに表示する件数は content/en/_index.md と content/ja/_index.md の
 # news ブロックの `count` で変更できます。
 
+- date: "2026-12-16"
+  en: >-
+    Attended the autumn 2026 meeting of the Ultrafast Quantum Workshop
+    (超高速量子研究会2026秋) at the University of Tsukuba.
+  ja: >-
+    筑波大学で開催された「超高速量子研究会2026秋」に参加しました。
+
+- date: "2026-12-11"
+  en: >-
+    Presented our SPReAD project — *Establishing quantitative tunneling
+    spectroscopy in THz-STM through AI-based inverse-problem solving, and
+    analysis of ultrafast photoexcited electron dynamics* — at the SPReAD1000
+    case-study and networking meeting held by the Center for Artificial
+    Intelligence Research (C-AIR), University of Tsukuba.
+  ja: >-
+    筑波大学 人工知能科学センター主催「SPReAD1000 事例紹介＆交流会」にて、
+    事例紹介「AI逆問題解法によるTHz-STM定量トンネル分光の確立と光励起超高速電子
+    ダイナミクスの解析」を発表しました。
+
 - date: "2026-11-30"
   en: >-
     Presented a poster, *Instrumentation and Application of THz-STM for
